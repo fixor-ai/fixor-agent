@@ -1,0 +1,19 @@
+{
+  "name": "fixor",
+  "version": "0.10.0",
+  "description": "Operate your company with Fixor from Claude or Claude Code: quotes, sales orders, stock, purchases, dispatch, returns, tasks, finance and accounting, through Fixor's MCP server and skills that teach each flow.",
+  "author": {
+    "name": "Fixor",
+    "url": "https://fixor.ai"
+  },
+  "homepage": "https://github.com/fixor-ai/fixor-agent",
+  "repository": "https://github.com/fixor-ai/fixor-agent",
+  "privacyPolicyUrl": "https://fixor.ai/privacy",
+  "keywords": [
+    "fixor",
+    "erp",
+    "sales",
+    "distribution",
+    "mcp"
+  ]
+}

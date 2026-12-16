@@ -1,0 +1,15 @@
+{
+  "name": "fixor",
+  "version": "0.10.0",
+  "description": "Operate your company with Fixor: quotes, sales orders, stock, purchases, dispatch, returns, tasks, finance and accounting.",
+  "contextFileName": "skills/fixor-workflow/SKILL.md",
+  "mcpServers": {
+    "fixor": {
+      "httpUrl": "https://app.fixor.ai/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "fixor-gemini-cli"
+      }
+    }
+  }
+}

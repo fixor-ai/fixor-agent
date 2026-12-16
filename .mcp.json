@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "fixor": {
+      "type": "http",
+      "url": "https://app.fixor.ai/mcp",
+      "oauth": {
+        "clientId": "fixor-claude-code"
+      }
+    }
+  }
+}

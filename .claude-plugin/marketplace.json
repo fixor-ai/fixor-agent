@@ -1,0 +1,15 @@
+{
+  "name": "fixor-agent",
+  "description": "Fixor's agent kit for Claude and Claude Code: the skills and the MCP server to operate your company with Fixor.",
+  "owner": {
+    "name": "Fixor",
+    "url": "https://fixor.ai"
+  },
+  "plugins": [
+    {
+      "name": "fixor",
+      "source": "./",
+      "description": "Operate your company with Fixor from Claude or Claude Code."
+    }
+  ]
+}
