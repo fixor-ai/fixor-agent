@@ -4,7 +4,7 @@ description: Keep a company's books in Fixor as an accountant's assistant. Read 
 compatibility: "Requires the Fixor MCP server. Uses the generic erp_queries_* and erp_commands_* tools for the accounting.*, reporting.*, tax.* and assistance.* commands and reads; accounting has no dedicated tools."
 metadata:
   author: Fixor
-  version: 0.8.2
+  version: 0.8.3
 ---
 
 # Keeping the books with Fixor

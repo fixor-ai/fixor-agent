@@ -1,6 +1,6 @@
 {
   "name": "fixor",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "Operate your company with Fixor: quotes, sales orders, stock, purchases, dispatch, returns, tasks, finance and accounting.",
   "contextFileName": "skills/fixor-workflow/SKILL.md",
   "mcpServers": {

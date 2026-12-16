@@ -1,6 +1,6 @@
 {
   "name": "fixor",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "Operate your company with Fixor from Claude or Claude Code: quotes, sales orders, stock, purchases, dispatch, returns, tasks, finance and accounting, through Fixor's MCP server and skills that teach each flow.",
   "author": {
     "name": "Fixor",
